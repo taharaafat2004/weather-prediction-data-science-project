@@ -1,0 +1,31 @@
+predictions.db
+__pycache__/
+results/training_log.txt
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Application runtime
+predictions.db
+results/training_log.txt
+
+# Streamlit secrets
+.streamlit/secrets.toml

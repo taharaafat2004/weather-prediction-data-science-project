@@ -1,0 +1,13 @@
+{
+  "raw rows": 289347,
+  "raw columns": 24,
+  "duplicates removed": 0,
+  "invalid values set to missing": 0,
+  "rows without target removed": 9934,
+  "columns dropped": "RISK_MM, Evaporation, Sunshine",
+  "clean rows": 279413,
+  "rows used for modeling": 40000,
+  "train rows": 31998,
+  "test rows": 8002,
+  "split date": "2023-07-26"
+}
